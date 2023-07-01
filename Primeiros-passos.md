@@ -2,6 +2,7 @@
 
 - Visual Studio - https://visualstudio.microsoft.com/vs/ - Comunity
 - .NET 7 SDK - https://dotnet.microsoft.com/en-us/download/dotnet/7.0
+- SQL Server Management Studio - https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16
 - Git - https://git-scm.com/downloads
 - Tortoise Git - https://tortoisegit.org/
 
