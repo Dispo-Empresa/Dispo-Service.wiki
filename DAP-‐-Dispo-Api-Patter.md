@@ -1,3 +1,49 @@
-# Dispo API Pattern
+# O que é o DAP?
 
-https://github.com/Dispo-Empresa/Dispo-Service/wiki/Padr%C3%B5es-de-desenvolvimento-em-C%23
+O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chamadas quanto para as implementações.
+
+<a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1">Padrão de URL usado</a>
+
+# Construindo um Controller
+
+Os controllers devem ser feitos na pasta Controllers dentro do projeto da API do Dispo
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/a465d95b-79ed-491c-8f80-e66b52cfb252" width="300px" />
+
+Botão direito na pasta `Controllers > Add > Class > API Controller - Empty`
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6c4306d8-b72e-46af-ba34-1130b63f2878" width="600px" />
+
+A rota do controller deve ter o final com o nome do controller em minúsculo
+
+**Exemplo:** O nome do controller é **TesteController**, a rota fica **[Route("/api/v1/teste")]**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8924dad9-8372-4705-8e88-232f0da63060" width="350px" />
+
+**Objeto de retorno da API - ResponseModelBuilder:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="350px" />
+
+**Exemplo de resposta:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/04ac18c7-aac9-4b2d-acfd-ef934df4d955" width="700px" />
+
+## Parâmetros
+
+Nesse caso a rota ficaria:
+
+**Rota do controller: `/api/v1/teste/`**
+
+**Exemplo de GET com apenas 1 parâmetro: `/api/v1/teste/1`**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/567ea3e3-8aeb-4a94-a01e-88fd6ee4fe19" width="300px" />
+
+**Exemplo de GET com dois ou mais parâmetros: `/api/v1/teste/id=1&outroParametro=valorAqui`**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/21326fe4-6655-4a62-ad4b-d48d825d60d7" width="300px" />
+
+## Annotations usadas
+
+As "annotations" para API são usadas para fornecer informações adicionais e metadados sobre os tipos, membros e parâmetros em uma API. Elas são usadas para documentar e descrever aspectos importantes da API, como a semântica, restrições, comportamento esperado, validação e outras informações relevantes para os desenvolvedores que irão consumir a API.
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/fdab2607-64e7-415d-9a79-aed4b2ef7285" width="400px" />
