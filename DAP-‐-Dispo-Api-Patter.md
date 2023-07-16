@@ -26,11 +26,13 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 
 ## Resposta
 
-**Objeto de retorno da API - ResponseModelBuilder:**
+### Objeto de retorno da API
+
+**ResponseModelBuilder**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="350px" />
 
-**Exemplo de resposta:**
+### Exemplo de resposta:
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/04ac18c7-aac9-4b2d-acfd-ef934df4d955" width="700px" />
 
