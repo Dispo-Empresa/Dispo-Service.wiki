@@ -34,13 +34,27 @@ Nesse caso a rota ficaria:
 
 **Rota do controller: `/api/v1/teste/`**
 
-**Exemplo de GET com apenas 1 parâmetro: `/api/v1/teste/1`**
+### Exemplo de GET com apenas 1 parâmetro:
+
+**Rota: `/api/v1/teste/1`**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/567ea3e3-8aeb-4a94-a01e-88fd6ee4fe19" width="300px" />
 
-**Exemplo de GET com dois ou mais parâmetros: `/api/v1/teste/id=1&outroParametro=valorAqui`**
+### Exemplo de GET com dois ou mais parâmetros:
+
+**Rota: `/api/v1/teste/id=1&outroParametro=valorAqui`**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/21326fe4-6655-4a62-ad4b-d48d825d60d7" width="300px" />
+
+### Exemplo de POST
+
+**OBS:** o parâmetro deve ter o [FromBody] para a api identificar que ele vai vir do body e não de outro lugar, como na rota ou algo do tipo
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/d4a5b407-a6a6-4808-afa9-16b4b71ef4d5" width="500px" />
+
+**Dto de exemplo:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1b6ad31f-fc9d-462b-bbcd-5c5d6a10efe5" width="300px" />
 
 ## Annotations usadas
 
