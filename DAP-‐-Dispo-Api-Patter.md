@@ -4,6 +4,10 @@ O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chama
 
 <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1">Padrão de URL usado</a>
 
+**Wiki do DAP para fazer uma chamada de API**
+
+<a href="https://github.com/Dispo-Empresa/Dispo-Client/wiki/DAP-%E2%80%90-Dispo-Api-Patter">DAP no REACT</a>
+
 # Construindo um Controller
 
 Os controllers devem ser feitos na pasta Controllers dentro do projeto da API do Dispo
