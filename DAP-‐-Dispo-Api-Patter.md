@@ -24,6 +24,8 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8924dad9-8372-4705-8e88-232f0da63060" width="350px" />
 
+## Resposta
+
 **Objeto de retorno da API - ResponseModelBuilder:**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="350px" />
