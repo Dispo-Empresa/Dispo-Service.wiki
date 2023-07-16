@@ -30,7 +30,7 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 
 **ResponseModelBuilder**
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="350px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="400px" />
 
 ### Exemplo de resposta:
 
