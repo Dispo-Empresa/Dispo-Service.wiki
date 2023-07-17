@@ -69,3 +69,5 @@ Nesse caso a rota ficaria:
 As "annotations" para API são usadas para fornecer informações adicionais e metadados sobre os tipos, membros e parâmetros em uma API. Elas são usadas para documentar e descrever aspectos importantes da API, como a semântica, restrições, comportamento esperado, validação e outras informações relevantes para os desenvolvedores que irão consumir a API.
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/fdab2607-64e7-415d-9a79-aed4b2ef7285" width="400px" />
+
+# API Async
