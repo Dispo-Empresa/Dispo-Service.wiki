@@ -58,13 +58,13 @@ Nesse caso a rota ficaria:
 
 **OBS:** o parâmetro deve ter o [FromBody] para a api identificar que ele vai vir do body e não de outro lugar, como na rota ou algo do tipo
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/d4a5b407-a6a6-4808-afa9-16b4b71ef4d5" width="500px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/d4a5b407-a6a6-4808-afa9-16b4b71ef4d5" width="400px" />
 
 ### Model/Dto para transição de dados entre React - API
 
-O nome das propriedades do model/dto devem ser igual ao nome das propriedades de transição do react, ou usar a o atributo [JsonPropertyName("NomeCustomizado")], segue:
+O nome das propriedades do model/dto devem ser igual ao nome das propriedades de transição do react, ou usar a o atributo **[JsonPropertyName("NomeCustomizado")]**, segue:
 
-![image](https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/71fd5824-a096-4ef3-bfc4-9d47d76d3afc)
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/71fd5824-a096-4ef3-bfc4-9d47d76d3afc" width="400px" />
 
 <a href="https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/customize-properties?pivots=dotnet-7-0">Documentação JsonProperty 1</a>
 
@@ -72,8 +72,11 @@ O nome das propriedades do model/dto devem ser igual ao nome das propriedades de
 
 **Dto de exemplo:**
 
-![image](https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/2e43f394-1705-4073-8d3c-e4beaa2fc0dc)
+**REACT**
 
+<img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/2e43f394-1705-4073-8d3c-e4beaa2fc0dc" width="300px" />
+
+**.NET**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1b6ad31f-fc9d-462b-bbcd-5c5d6a10efe5" width="300px" />
 
