@@ -25,3 +25,9 @@ Em resumo, o Entity Framework simplifica o acesso e a manipulação de dados em 
 <img src="https://github.com/Dispo-Empresa/Dispo-Service/assets/70355394/94906a01-ace9-4ba5-b2f6-3df3fdd4d6da" width="500px" />
 
 Dessa forma o banco de dados vai ser criado/atualizado no **Sql Server Management Studio**
+
+# Consultas com EF Core
+
+## Como fazer consultas por query
+
+https://www.entityframeworktutorial.net/efcore/raw-sql-queries-in-ef-core.aspx#:~:text=Entity%20Framework%20Core%20provides%20the,SchoolContext()%3B%20var%20students%20%3D%20context.
