@@ -1,3 +1,5 @@
+https://www.erlang.org/downloads
+
 ### Instalando o serviço do RabbitMQ para usar localmente:
 
 Desenvolvendo...
